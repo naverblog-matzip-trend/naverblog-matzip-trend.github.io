@@ -1,0 +1,2167 @@
+{
+  "date": "2026-12-19",
+  "regions": {
+    "강남": [
+      {
+        "name": "띤꾸이",
+        "category": "기타"
+      },
+      {
+        "name": "인량훠궈",
+        "category": "중식"
+      },
+      {
+        "name": "크래버대게나라 강남점",
+        "category": "기타"
+      },
+      {
+        "name": "마초쉐프 강남본점",
+        "category": "양식"
+      },
+      {
+        "name": "치솟 역삼본점",
+        "category": "일식"
+      },
+      {
+        "name": "프론트서울",
+        "category": "카페"
+      },
+      {
+        "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
+        "category": "카페"
+      },
+      {
+        "name": "파티클리에",
+        "category": "카페"
+      },
+      {
+        "name": "도레도레 코엑스점",
+        "category": "카페"
+      },
+      {
+        "name": "힉스커피",
+        "category": "카페"
+      },
+      {
+        "name": "탐라담 매봉역점",
+        "category": "한식"
+      },
+      {
+        "name": "팔당족발",
+        "category": "한식"
+      },
+      {
+        "name": "길농원 대치점",
+        "category": "한식"
+      },
+      {
+        "name": "삼강장어",
+        "category": "한식"
+      },
+      {
+        "name": "황금돈가",
+        "category": "한식"
+      },
+      {
+        "name": "깜브레",
+        "category": "술집"
+      },
+      {
+        "name": "신사만장어",
+        "category": "한식"
+      },
+      {
+        "name": "한우드림 신사직영점",
+        "category": "한식"
+      },
+      {
+        "name": "선릉 닭곰탕",
+        "category": "한식"
+      },
+      {
+        "name": "한우드림 정육식당",
+        "category": "고기"
+      }
+    ],
+    "성수": [
+      {
+        "name": "올기",
+        "category": "카페"
+      },
+      {
+        "name": "성수 담린",
+        "category": "한식"
+      },
+      {
+        "name": "오르노 성수점",
+        "category": "양식"
+      },
+      {
+        "name": "왓어브레드 성수점",
+        "category": "카페"
+      },
+      {
+        "name": "더 하우스 오브 테라로사 서울",
+        "category": "카페"
+      },
+      {
+        "name": "시즈니",
+        "category": "카페"
+      },
+      {
+        "name": "라에비뉴 성수",
+        "category": "카페"
+      },
+      {
+        "name": "더푸드인시티",
+        "category": "기타"
+      },
+      {
+        "name": "청수먹거리",
+        "category": "한식"
+      },
+      {
+        "name": "코시 성수점",
+        "category": "술집"
+      },
+      {
+        "name": "스시도쿠 더성수",
+        "category": "일식"
+      },
+      {
+        "name": "목목 성수점",
+        "category": "양식"
+      },
+      {
+        "name": "bd버거 성수역연무장길 점심저녁",
+        "category": "기타"
+      },
+      {
+        "name": "선채 성수",
+        "category": "한식"
+      },
+      {
+        "name": "성수아구",
+        "category": "한식"
+      },
+      {
+        "name": "성수다락",
+        "category": "양식"
+      },
+      {
+        "name": "포유 성수",
+        "category": "기타"
+      },
+      {
+        "name": "카오",
+        "category": "기타"
+      },
+      {
+        "name": "아웃오브오더",
+        "category": "한식"
+      },
+      {
+        "name": "풍조미역 성수본점",
+        "category": "한식"
+      },
+      {
+        "name": "다반 성수",
+        "category": "한식"
+      },
+      {
+        "name": "산리지 성수점",
+        "category": "한식"
+      }
+    ],
+    "잠실": [
+      {
+        "name": "매드포갈릭 롯데시네마월드타워점",
+        "category": "양식"
+      },
+      {
+        "name": "애슐리퀸즈 잠실롯데캐슬점",
+        "category": "기타"
+      },
+      {
+        "name": "마노디셰프 잠실점",
+        "category": "기타"
+      },
+      {
+        "name": "투파인드피터 잠실점",
+        "category": "양식"
+      },
+      {
+        "name": "빕스 잠실점",
+        "category": "기타"
+      },
+      {
+        "name": "차지 롯데월드점",
+        "category": "카페"
+      },
+      {
+        "name": "고디바 롯데월드몰점",
+        "category": "카페"
+      },
+      {
+        "name": "런던베이글뮤지엄 잠실",
+        "category": "카페"
+      },
+      {
+        "name": "카페페퍼",
+        "category": "카페"
+      },
+      {
+        "name": "카페드로잉 석촌호수점",
+        "category": "카페"
+      },
+      {
+        "name": "길농원 대치점",
+        "category": "한식"
+      },
+      {
+        "name": "황금돈가",
+        "category": "한식"
+      },
+      {
+        "name": "신선계 춘천숯불닭갈비 잠실새내본점",
+        "category": "한식"
+      },
+      {
+        "name": "우츄진 롯데백화점 잠실점",
+        "category": "일식"
+      },
+      {
+        "name": "오일리버거 잠실석촌호수직영점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 잠실새내역점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 잠실스타파크점",
+        "category": "기타"
+      },
+      {
+        "name": "돈순장 잠실새내 본점",
+        "category": "한식"
+      },
+      {
+        "name": "진성한우곱창 방이직영점",
+        "category": "한식"
+      },
+      {
+        "name": "진원소우 잠실새내점",
+        "category": "한식"
+      },
+      {
+        "name": "스시이안앤 송파가락동점",
+        "category": "일식"
+      }
+    ],
+    "회기": [
+      {
+        "name": "크치치킨 회기점",
+        "category": "치킨"
+      },
+      {
+        "name": "가치로아",
+        "category": "일식"
+      },
+      {
+        "name": "경성고기꾼",
+        "category": "한식"
+      },
+      {
+        "name": "바다생산 대광어 동대문본점",
+        "category": "한식"
+      },
+      {
+        "name": "한시십일분",
+        "category": "카페"
+      },
+      {
+        "name": "무드베이킹",
+        "category": "카페"
+      },
+      {
+        "name": "샤갈의 마을",
+        "category": "카페"
+      },
+      {
+        "name": "투썸플레이스 휘경점",
+        "category": "카페"
+      },
+      {
+        "name": "8번가",
+        "category": "카페"
+      },
+      {
+        "name": "샐러디 경희대점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 동덕여대점",
+        "category": "기타"
+      },
+      {
+        "name": "도읍지",
+        "category": "한식"
+      },
+      {
+        "name": "서울본본갈비",
+        "category": "한식"
+      },
+      {
+        "name": "육담판 회기점",
+        "category": "한식"
+      },
+      {
+        "name": "거복이식당 회기 본점",
+        "category": "한식"
+      },
+      {
+        "name": "이문동그집 회기역 직영점",
+        "category": "한식"
+      },
+      {
+        "name": "록갈비 회기점",
+        "category": "한식"
+      },
+      {
+        "name": "텐동토리텐",
+        "category": "일식"
+      },
+      {
+        "name": "키친요로시쿠",
+        "category": "일식"
+      },
+      {
+        "name": "하마루 회기점",
+        "category": "술집"
+      },
+      {
+        "name": "카츠이로하",
+        "category": "일식"
+      }
+    ],
+    "여의도": [
+      {
+        "name": "베테랑칼국수 여의도점",
+        "category": "한식"
+      },
+      {
+        "name": "아크 여의도점",
+        "category": "술집"
+      },
+      {
+        "name": "테라로사 여의도한강공원점",
+        "category": "카페"
+      },
+      {
+        "name": "무탄 여의도점",
+        "category": "중식"
+      },
+      {
+        "name": "통영굴찜",
+        "category": "한식"
+      },
+      {
+        "name": "왓어브레드 여의도점",
+        "category": "카페"
+      },
+      {
+        "name": "미켈레커피 여의도점",
+        "category": "카페"
+      },
+      {
+        "name": "킵댓 여의도점",
+        "category": "카페"
+      },
+      {
+        "name": "브로트아트 여의도 본점",
+        "category": "카페"
+      },
+      {
+        "name": "옥된장 문래역점",
+        "category": "한식"
+      },
+      {
+        "name": "쿠시카진",
+        "category": "일식"
+      },
+      {
+        "name": "숯불구이몽로 여의도본점",
+        "category": "한식"
+      },
+      {
+        "name": "샐러디 여의도공원점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 여의도역점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 여의도KBS점",
+        "category": "기타"
+      },
+      {
+        "name": "숨은꼬치",
+        "category": "중식"
+      },
+      {
+        "name": "할머니의부뚜막 샛강역 KBS별관 여의도롯데캐슬아이비점",
+        "category": "한식"
+      },
+      {
+        "name": "은행골 여의도점",
+        "category": "일식"
+      },
+      {
+        "name": "여의도 스마일삼겹 본점",
+        "category": "한식"
+      },
+      {
+        "name": "청기와가든 여의도점",
+        "category": "한식"
+      }
+    ],
+    "홍대": [
+      {
+        "name": "산장물갈비",
+        "category": "한식"
+      },
+      {
+        "name": "이태원사랑채 합정점",
+        "category": "한식"
+      },
+      {
+        "name": "로위하우스",
+        "category": "카페"
+      },
+      {
+        "name": "쭈탄",
+        "category": "한식"
+      },
+      {
+        "name": "일체마부시",
+        "category": "일식"
+      },
+      {
+        "name": "콘피 합정점",
+        "category": "카페"
+      },
+      {
+        "name": "홍대카페 소각커피",
+        "category": "카페"
+      },
+      {
+        "name": "키친205 홍대점",
+        "category": "카페"
+      },
+      {
+        "name": "더블유오앤",
+        "category": "카페"
+      },
+      {
+        "name": "목구멍 홍대입구역점",
+        "category": "한식"
+      },
+      {
+        "name": "설레임삼겹살 신촌점",
+        "category": "한식"
+      },
+      {
+        "name": "쿠시카진",
+        "category": "일식"
+      },
+      {
+        "name": "손탁커피",
+        "category": "카페"
+      },
+      {
+        "name": "숨은꼬치",
+        "category": "중식"
+      },
+      {
+        "name": "코시 합정역점",
+        "category": "술집"
+      },
+      {
+        "name": "호랭이양꼬치",
+        "category": "중식"
+      },
+      {
+        "name": "뉴오더클럽 연남",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 합정역점",
+        "category": "기타"
+      },
+      {
+        "name": "오밀 홍대",
+        "category": "양식"
+      },
+      {
+        "name": "할랄스텍스",
+        "category": "양식"
+      },
+      {
+        "name": "주락간",
+        "category": "술집"
+      },
+      {
+        "name": "만월당 합정점",
+        "category": "술집"
+      }
+    ],
+    "종로": [
+      {
+        "name": "디라이프스타일키친 광화문점",
+        "category": "양식"
+      },
+      {
+        "name": "용가회전훠궈 동대문현대아울렛점",
+        "category": "중식"
+      },
+      {
+        "name": "멜팅샵 & 퍼프룸",
+        "category": "기타"
+      },
+      {
+        "name": "스케줄 오스테리아",
+        "category": "양식"
+      },
+      {
+        "name": "주유별장 광화문점",
+        "category": "한식"
+      },
+      {
+        "name": "해운대달맞이빵 청계천점",
+        "category": "카페"
+      },
+      {
+        "name": "JW메리어트동대문스퀘어서울 더 라운지",
+        "category": "카페"
+      },
+      {
+        "name": "콜렉티보 광화문디타워점",
+        "category": "카페"
+      },
+      {
+        "name": "프랑스루브르바게트 스타필드애비뉴 그랑서울점",
+        "category": "카페"
+      },
+      {
+        "name": "안녕 브릭샌드 인사동점",
+        "category": "카페"
+      },
+      {
+        "name": "구옥",
+        "category": "한식"
+      },
+      {
+        "name": "숨은고깃집 종묘본점",
+        "category": "한식"
+      },
+      {
+        "name": "소주물 신당중앙시장점",
+        "category": "한식"
+      },
+      {
+        "name": "숨은나무",
+        "category": "한식"
+      },
+      {
+        "name": "막삼가 을지로",
+        "category": "한식"
+      },
+      {
+        "name": "을지로 헤이지니",
+        "category": "술집"
+      },
+      {
+        "name": "안국약방",
+        "category": "한식"
+      },
+      {
+        "name": "효담칼국수 닭한마리 명동본점",
+        "category": "한식"
+      },
+      {
+        "name": "숯토리 야장종로본점",
+        "category": "술집"
+      },
+      {
+        "name": "온점 을지로점",
+        "category": "한식"
+      },
+      {
+        "name": "이여곰탕 종로점",
+        "category": "한식"
+      }
+    ],
+    "용산": [
+      {
+        "name": "때가이르매",
+        "category": "카페"
+      },
+      {
+        "name": "마마라라 훠궈",
+        "category": "중식"
+      },
+      {
+        "name": "중화식 용산점",
+        "category": "중식"
+      },
+      {
+        "name": "스탠다드번",
+        "category": "카페"
+      },
+      {
+        "name": "한남물터",
+        "category": "술집"
+      },
+      {
+        "name": "도레도레 서울역점",
+        "category": "카페"
+      },
+      {
+        "name": "도토리 용산점",
+        "category": "카페"
+      },
+      {
+        "name": "스타벅스 더남산서울타워점",
+        "category": "카페"
+      },
+      {
+        "name": "인기야아",
+        "category": "카페"
+      },
+      {
+        "name": "지지고 숙명여대점",
+        "category": "기타"
+      },
+      {
+        "name": "쥬케로카페 숙대점",
+        "category": "카페"
+      },
+      {
+        "name": "쿠시카진",
+        "category": "일식"
+      },
+      {
+        "name": "설레임삼겹살 신촌점",
+        "category": "한식"
+      },
+      {
+        "name": "라따뚜이 인 서울",
+        "category": "기타"
+      },
+      {
+        "name": "뉴오더클럽 한남",
+        "category": "기타"
+      },
+      {
+        "name": "바로뜨는집",
+        "category": "한식"
+      },
+      {
+        "name": "계경순대국 숙대입구역점",
+        "category": "고기"
+      },
+      {
+        "name": "일월카츠 용산점",
+        "category": "일식"
+      },
+      {
+        "name": "효뜨",
+        "category": "기타"
+      },
+      {
+        "name": "미우미가 용산",
+        "category": "한식"
+      },
+      {
+        "name": "임사부중화요리몽콕",
+        "category": "중식"
+      },
+      {
+        "name": "효담칼국수 닭한마리 명동본점",
+        "category": "한식"
+      }
+    ],
+    "영등포": [
+      {
+        "name": "37.5 시그니처 타임스퀘어점",
+        "category": "양식"
+      },
+      {
+        "name": "베테랑칼국수 여의도점",
+        "category": "한식"
+      },
+      {
+        "name": "당산오돌 영등포본점",
+        "category": "한식"
+      },
+      {
+        "name": "바이킹스워프 영등포타임스퀘어점",
+        "category": "술집"
+      },
+      {
+        "name": "아크 여의도점",
+        "category": "술집"
+      },
+      {
+        "name": "테라로사 여의도한강공원점",
+        "category": "카페"
+      },
+      {
+        "name": "문래 마이스페이스",
+        "category": "카페"
+      },
+      {
+        "name": "아이스버그 라운지",
+        "category": "카페"
+      },
+      {
+        "name": "맨홀커피",
+        "category": "카페"
+      },
+      {
+        "name": "맨홀커피웨스턴책방",
+        "category": "카페"
+      },
+      {
+        "name": "옥된장 문래역점",
+        "category": "한식"
+      },
+      {
+        "name": "인기맛집",
+        "category": "한식"
+      },
+      {
+        "name": "쿠시카진",
+        "category": "일식"
+      },
+      {
+        "name": "설레임삼겹살 신촌점",
+        "category": "한식"
+      },
+      {
+        "name": "목구멍 홍대입구역점",
+        "category": "한식"
+      },
+      {
+        "name": "청기와타운 영등포본점",
+        "category": "한식"
+      },
+      {
+        "name": "간재비",
+        "category": "한식"
+      },
+      {
+        "name": "숯불구이몽로 여의도본점",
+        "category": "한식"
+      },
+      {
+        "name": "산산도도",
+        "category": "카페"
+      },
+      {
+        "name": "샐러디 영등포구청역점",
+        "category": "기타"
+      }
+    ],
+    "연남": [
+      {
+        "name": "버터앤쉘터 연남점",
+        "category": "카페"
+      },
+      {
+        "name": "일체마부시",
+        "category": "일식"
+      },
+      {
+        "name": "부추긴돼지",
+        "category": "한식"
+      },
+      {
+        "name": "뉴오더클럽 연남",
+        "category": "기타"
+      },
+      {
+        "name": "아민 연남",
+        "category": "양식"
+      },
+      {
+        "name": "오에세 ose",
+        "category": "카페"
+      },
+      {
+        "name": "카페 드 래빗",
+        "category": "카페"
+      },
+      {
+        "name": "러프러프 베이크샵",
+        "category": "카페"
+      },
+      {
+        "name": "달콤다정 연남점",
+        "category": "카페"
+      },
+      {
+        "name": "인기갈비",
+        "category": "한식"
+      },
+      {
+        "name": "설레임삼겹살 신촌점",
+        "category": "한식"
+      },
+      {
+        "name": "목구멍 홍대입구역점",
+        "category": "한식"
+      },
+      {
+        "name": "손탁커피",
+        "category": "카페"
+      },
+      {
+        "name": "일기",
+        "category": "카페"
+      },
+      {
+        "name": "숨은꼬치",
+        "category": "중식"
+      },
+      {
+        "name": "도우클럽 연희본점",
+        "category": "기타"
+      },
+      {
+        "name": "수수연남",
+        "category": "한식"
+      },
+      {
+        "name": "연남동와이탑",
+        "category": "양식"
+      },
+      {
+        "name": "오밀 홍대",
+        "category": "양식"
+      },
+      {
+        "name": "할랄스텍스",
+        "category": "양식"
+      },
+      {
+        "name": "주락간",
+        "category": "술집"
+      }
+    ],
+    "동탄": [
+      {
+        "name": "한마음정육식당 동탄호수공원점",
+        "category": "한식"
+      },
+      {
+        "name": "디라이프스타일키친 롯데백화점 동탄점",
+        "category": "양식"
+      },
+      {
+        "name": "라오충칭훠궈",
+        "category": "중식"
+      },
+      {
+        "name": "동백연화 동탄점",
+        "category": "한식"
+      },
+      {
+        "name": "정육식당육국 동탄점",
+        "category": "고기"
+      },
+      {
+        "name": "창억떡 동탄점",
+        "category": "카페"
+      },
+      {
+        "name": "어반리 st 동탄점",
+        "category": "카페"
+      },
+      {
+        "name": "우리케이크",
+        "category": "카페"
+      },
+      {
+        "name": "네이처스케이프 플러스",
+        "category": "카페"
+      },
+      {
+        "name": "하얀풍차제과점 동탄역점",
+        "category": "카페"
+      },
+      {
+        "name": "샤브20 경기오산점",
+        "category": "일식"
+      },
+      {
+        "name": "더몰트하우스 동탄2신도시점",
+        "category": "양식"
+      },
+      {
+        "name": "대궐막국수 동탄오산직영점",
+        "category": "한식"
+      },
+      {
+        "name": "샐러디 동탄센트럴파크점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 동탄역점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 동탄레이크꼬모점",
+        "category": "기타"
+      },
+      {
+        "name": "샤브20 동탄능동점",
+        "category": "일식"
+      },
+      {
+        "name": "참솥 동탄레이크꼬모점",
+        "category": "한식"
+      },
+      {
+        "name": "봄설 본점",
+        "category": "한식"
+      },
+      {
+        "name": "남도연프리미엄",
+        "category": "한식"
+      },
+      {
+        "name": "기세 동탄",
+        "category": "한식"
+      },
+      {
+        "name": "연담채",
+        "category": "한식"
+      }
+    ],
+    "제주": [
+      {
+        "name": "우녁집 서귀포 올레시장점",
+        "category": "한식"
+      },
+      {
+        "name": "태산감자탕 제주본점",
+        "category": "한식"
+      },
+      {
+        "name": "미송식탁",
+        "category": "한식"
+      },
+      {
+        "name": "감초식당 신제주점",
+        "category": "한식"
+      },
+      {
+        "name": "늘봄흑돼지",
+        "category": "한식"
+      },
+      {
+        "name": "자연in PLANT827",
+        "category": "카페"
+      },
+      {
+        "name": "픽업카페 본점",
+        "category": "카페"
+      },
+      {
+        "name": "동박낭",
+        "category": "카페"
+      },
+      {
+        "name": "리버브제주",
+        "category": "카페"
+      },
+      {
+        "name": "도바나",
+        "category": "카페"
+      },
+      {
+        "name": "삼미횟집 제주공항점",
+        "category": "한식"
+      },
+      {
+        "name": "탕화쿵푸마라탕 제주연동점",
+        "category": "기타"
+      },
+      {
+        "name": "금능샌드",
+        "category": "양식"
+      },
+      {
+        "name": "홍쉐프의중국집",
+        "category": "중식"
+      },
+      {
+        "name": "대게마을",
+        "category": "기타"
+      },
+      {
+        "name": "명물",
+        "category": "한식"
+      },
+      {
+        "name": "돈게도라 근고기",
+        "category": "한식"
+      },
+      {
+        "name": "태연종합정육식당",
+        "category": "고기"
+      },
+      {
+        "name": "애월 고불락",
+        "category": "한식"
+      },
+      {
+        "name": "더웨이팅",
+        "category": "일식"
+      },
+      {
+        "name": "제돈상회",
+        "category": "한식"
+      },
+      {
+        "name": "제주고사리해장국 중문본점",
+        "category": "한식"
+      },
+      {
+        "name": "달치즈 구좌세화점",
+        "category": "카페"
+      },
+      {
+        "name": "허그인 제주",
+        "category": "카페"
+      }
+    ],
+    "부산": [
+      {
+        "name": "향택 전포점",
+        "category": "한식"
+      },
+      {
+        "name": "홍유단 서면",
+        "category": "중식"
+      },
+      {
+        "name": "서면 고메",
+        "category": "카페"
+      },
+      {
+        "name": "래프터빌리지",
+        "category": "양식"
+      },
+      {
+        "name": "힙피",
+        "category": "카페"
+      },
+      {
+        "name": "오르디",
+        "category": "카페"
+      },
+      {
+        "name": "그랑비",
+        "category": "카페"
+      },
+      {
+        "name": "카페 만디 cafe mandi",
+        "category": "카페"
+      },
+      {
+        "name": "뽁순이볶음밥&짜글이대가&인기급상승떡볶이 서면점",
+        "category": "한식"
+      },
+      {
+        "name": "행복한오리 구서",
+        "category": "한식"
+      },
+      {
+        "name": "가얏골감자탕 학장점",
+        "category": "한식"
+      },
+      {
+        "name": "은언손칼국수",
+        "category": "한식"
+      },
+      {
+        "name": "다이도코로 롯데백화점 광복점",
+        "category": "일식"
+      },
+      {
+        "name": "숨은맛집 하이든대동",
+        "category": "한식"
+      },
+      {
+        "name": "물고기삼촌",
+        "category": "한식"
+      },
+      {
+        "name": "한어부의고등어사랑 해운대",
+        "category": "한식"
+      },
+      {
+        "name": "마파람해물찜해물탕 구서본점",
+        "category": "한식"
+      },
+      {
+        "name": "궁전활어",
+        "category": "한식"
+      },
+      {
+        "name": "설야멱 부산서면",
+        "category": "한식"
+      },
+      {
+        "name": "진주냉면 대연본점",
+        "category": "한식"
+      },
+      {
+        "name": "스브로 수영역본점",
+        "category": "일식"
+      },
+      {
+        "name": "럭키상회",
+        "category": "한식"
+      },
+      {
+        "name": "카츠키친 프리미엄 전포 본점",
+        "category": "일식"
+      }
+    ],
+    "대구": [
+      {
+        "name": "멜파스타 동성로점",
+        "category": "양식"
+      },
+      {
+        "name": "우리는 정육가든 수성구점",
+        "category": "한식"
+      },
+      {
+        "name": "슬로우벗베럴 대구점",
+        "category": "카페"
+      },
+      {
+        "name": "우리는 정육가든 달서구점",
+        "category": "한식"
+      },
+      {
+        "name": "앞산주택 앞산본점",
+        "category": "양식"
+      },
+      {
+        "name": "인더매스 삼덕",
+        "category": "카페"
+      },
+      {
+        "name": "프랭크프랭크 동성로점",
+        "category": "카페"
+      },
+      {
+        "name": "르배 본점",
+        "category": "카페"
+      },
+      {
+        "name": "새들스커피앤바",
+        "category": "카페"
+      },
+      {
+        "name": "살롱슈크레 더현대 대구점",
+        "category": "카페"
+      },
+      {
+        "name": "대구 수상한한옥집",
+        "category": "술집"
+      },
+      {
+        "name": "참윤슬갈비 칠성점",
+        "category": "한식"
+      },
+      {
+        "name": "동궁찜닭 반월당점",
+        "category": "고기"
+      },
+      {
+        "name": "막삼가",
+        "category": "한식"
+      },
+      {
+        "name": "종로솥뚜껑 현풍유가점",
+        "category": "한식"
+      },
+      {
+        "name": "막창덕후 종로직영점",
+        "category": "한식"
+      },
+      {
+        "name": "야끼니꾸 고점 약령시본점",
+        "category": "한식"
+      },
+      {
+        "name": "노포숯불 동성로 삼덕동점",
+        "category": "한식"
+      },
+      {
+        "name": "포비 쌀국수 동성로본점",
+        "category": "기타"
+      },
+      {
+        "name": "반월당부자식당",
+        "category": "한식"
+      },
+      {
+        "name": "향택 본점",
+        "category": "한식"
+      },
+      {
+        "name": "향택 대구종로점",
+        "category": "한식"
+      },
+      {
+        "name": "향택 대봉점",
+        "category": "한식"
+      },
+      {
+        "name": "동곡제면 대구동성로본점",
+        "category": "한식"
+      }
+    ],
+    "인천": [
+      {
+        "name": "어롱사이드",
+        "category": "카페"
+      },
+      {
+        "name": "더뷔페 at 심비디움 송도점",
+        "category": "기타"
+      },
+      {
+        "name": "어다리횟집 부평점",
+        "category": "한식"
+      },
+      {
+        "name": "해녘집",
+        "category": "한식"
+      },
+      {
+        "name": "미차오름 본점",
+        "category": "한식"
+      },
+      {
+        "name": "팥티오 부평점",
+        "category": "카페"
+      },
+      {
+        "name": "포레스트아웃팅스 송도점",
+        "category": "카페"
+      },
+      {
+        "name": "팔레트디저트",
+        "category": "카페"
+      },
+      {
+        "name": "젠젠 본점",
+        "category": "카페"
+      },
+      {
+        "name": "인기급상승떡볶이 주안본점",
+        "category": "분식"
+      },
+      {
+        "name": "카페 옵스트",
+        "category": "카페"
+      },
+      {
+        "name": "홍백감자탕",
+        "category": "한식"
+      },
+      {
+        "name": "매점 인기가요 주안점",
+        "category": "카페"
+      },
+      {
+        "name": "봄이보리밥 청라점",
+        "category": "한식"
+      },
+      {
+        "name": "숯불주먹고기",
+        "category": "한식"
+      },
+      {
+        "name": "고집132 송도본점",
+        "category": "한식"
+      },
+      {
+        "name": "제일면옥 송도본점",
+        "category": "한식"
+      },
+      {
+        "name": "숨은포차",
+        "category": "술집"
+      },
+      {
+        "name": "더바른곱한우곱창 부평시장역본점",
+        "category": "한식"
+      },
+      {
+        "name": "부평직화구이쌈밥",
+        "category": "한식"
+      },
+      {
+        "name": "금갱돈연탄구이전문점",
+        "category": "한식"
+      },
+      {
+        "name": "더몰트하우스 송도점",
+        "category": "양식"
+      },
+      {
+        "name": "총각네 회포차",
+        "category": "한식"
+      },
+      {
+        "name": "을지로 연탄구이 루원시티점",
+        "category": "한식"
+      }
+    ],
+    "대전": [
+      {
+        "name": "글리하우스",
+        "category": "카페"
+      },
+      {
+        "name": "알바노어반 대전둔산점",
+        "category": "기타"
+      },
+      {
+        "name": "타카사",
+        "category": "카페"
+      },
+      {
+        "name": "훠궈먹고 대전둔산점",
+        "category": "중식"
+      },
+      {
+        "name": "크래버대게나라 대전유성점",
+        "category": "기타"
+      },
+      {
+        "name": "프랭크커핀바 대전둔산점",
+        "category": "카페"
+      },
+      {
+        "name": "키코",
+        "category": "카페"
+      },
+      {
+        "name": "카페 캠페인",
+        "category": "카페"
+      },
+      {
+        "name": "눈꽃샤브 도룡직영점",
+        "category": "일식"
+      },
+      {
+        "name": "꿀벌땅콩빵 가장한민점",
+        "category": "카페"
+      },
+      {
+        "name": "맛존매콤닭갈비 충대궁동점",
+        "category": "한식"
+      },
+      {
+        "name": "숨은 달인 횟집 물회",
+        "category": "한식"
+      },
+      {
+        "name": "병규돈까스 관평동 테크노점",
+        "category": "일식"
+      },
+      {
+        "name": "장원갑칼국수 대전유성점",
+        "category": "한식"
+      },
+      {
+        "name": "육화탄 대전롯데백화점 괴정점",
+        "category": "한식"
+      },
+      {
+        "name": "손의손 대전봉명점",
+        "category": "기타"
+      },
+      {
+        "name": "삼복씨닭갈비",
+        "category": "한식"
+      },
+      {
+        "name": "본암숯불뼈구이&감자탕",
+        "category": "한식"
+      },
+      {
+        "name": "박봉명생갈비 노은점",
+        "category": "한식"
+      },
+      {
+        "name": "한밭경양식 월평본점",
+        "category": "일식"
+      },
+      {
+        "name": "바시트",
+        "category": "술집"
+      }
+    ],
+    "광주": [
+      {
+        "name": "크림집 첨단점",
+        "category": "카페"
+      },
+      {
+        "name": "캐치스피자 광주본점",
+        "category": "양식"
+      },
+      {
+        "name": "애슐리퀸즈 광주유스퀘어점",
+        "category": "기타"
+      },
+      {
+        "name": "미식가 이모카세 상무본점 단체룸 저녁 한식",
+        "category": "한식"
+      },
+      {
+        "name": "더비",
+        "category": "카페"
+      },
+      {
+        "name": "크림집 수완점",
+        "category": "카페"
+      },
+      {
+        "name": "코코로나인",
+        "category": "카페"
+      },
+      {
+        "name": "세컨드원 광주수완점",
+        "category": "카페"
+      },
+      {
+        "name": "메가MGC커피 광주대점",
+        "category": "카페"
+      },
+      {
+        "name": "함부르크버거 본점",
+        "category": "기타"
+      },
+      {
+        "name": "함부르크버거 금호점",
+        "category": "기타"
+      },
+      {
+        "name": "인기식당",
+        "category": "한식"
+      },
+      {
+        "name": "호르몬치치 광주용봉점",
+        "category": "한식"
+      },
+      {
+        "name": "세석목장",
+        "category": "한식"
+      },
+      {
+        "name": "호르몬치치 광주첨단점",
+        "category": "한식"
+      },
+      {
+        "name": "백미옥 광주동천직영점",
+        "category": "한식"
+      },
+      {
+        "name": "쭈사장 광주금호본점",
+        "category": "한식"
+      },
+      {
+        "name": "진 민속촌",
+        "category": "한식"
+      },
+      {
+        "name": "미미원",
+        "category": "한식"
+      },
+      {
+        "name": "명불허전하하주",
+        "category": "술집"
+      },
+      {
+        "name": "동두천솥뚜껑삼겹살 광주풍암점",
+        "category": "한식"
+      }
+    ],
+    "수원": [
+      {
+        "name": "룹 디저트하우스",
+        "category": "카페"
+      },
+      {
+        "name": "솔밭 오리주물럭 망포역본점",
+        "category": "한식"
+      },
+      {
+        "name": "명품대패",
+        "category": "한식"
+      },
+      {
+        "name": "조기종의향미각 인계점",
+        "category": "중식"
+      },
+      {
+        "name": "매드포갈릭 롯데시네마 수원역점",
+        "category": "양식"
+      },
+      {
+        "name": "도나스데이 본점",
+        "category": "카페"
+      },
+      {
+        "name": "카페메이븐 광교",
+        "category": "카페"
+      },
+      {
+        "name": "버트",
+        "category": "카페"
+      },
+      {
+        "name": "레이어투레이어",
+        "category": "카페"
+      },
+      {
+        "name": "오렌지베이글 본점",
+        "category": "카페"
+      },
+      {
+        "name": "별미닭갈비막국수",
+        "category": "한식"
+      },
+      {
+        "name": "수원참숯돼지갈비",
+        "category": "한식"
+      },
+      {
+        "name": "돌판짜장 짜마 수원행궁동본점",
+        "category": "중식"
+      },
+      {
+        "name": "메가MGC커피 수지동천점",
+        "category": "카페"
+      },
+      {
+        "name": "모토이시 인계점",
+        "category": "고기"
+      },
+      {
+        "name": "수연만장 수원고색점",
+        "category": "한식"
+      },
+      {
+        "name": "희주반가72",
+        "category": "한식"
+      },
+      {
+        "name": "양마담 방촌양고기 인계점",
+        "category": "기타"
+      },
+      {
+        "name": "일성 율전동본점",
+        "category": "술집"
+      },
+      {
+        "name": "금정참치 본점",
+        "category": "한식"
+      },
+      {
+        "name": "송죽면옥",
+        "category": "한식"
+      },
+      {
+        "name": "송화양꼬치",
+        "category": "중식"
+      },
+      {
+        "name": "두강곱창 광교본점",
+        "category": "한식"
+      }
+    ],
+    "전주": [
+      {
+        "name": "넛지",
+        "category": "카페"
+      },
+      {
+        "name": "삼천빌리지 카페 삼천",
+        "category": "카페"
+      },
+      {
+        "name": "공탕집",
+        "category": "한식"
+      },
+      {
+        "name": "뚱돼지농장",
+        "category": "한식"
+      },
+      {
+        "name": "프랭크커핀바&베이커리 효자점",
+        "category": "카페"
+      },
+      {
+        "name": "디저트39 전주 객사점",
+        "category": "카페"
+      },
+      {
+        "name": "올올",
+        "category": "카페"
+      },
+      {
+        "name": "인기식당",
+        "category": "한식"
+      },
+      {
+        "name": "맨하탄베이글 전주효자동본점",
+        "category": "카페"
+      },
+      {
+        "name": "샐러디 전북도청점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디&샌드위치 평화점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 전주혁신도시점",
+        "category": "기타"
+      },
+      {
+        "name": "샐러디 전주송천점",
+        "category": "기타"
+      },
+      {
+        "name": "진원소우 전주신시가지점",
+        "category": "한식"
+      },
+      {
+        "name": "멘야케이 전주신시가지점",
+        "category": "일식"
+      },
+      {
+        "name": "모현동참숯집 전주송천동점",
+        "category": "한식"
+      },
+      {
+        "name": "호남각",
+        "category": "한식"
+      },
+      {
+        "name": "금양정 전주본점",
+        "category": "한식"
+      },
+      {
+        "name": "녹두꽃",
+        "category": "한식"
+      },
+      {
+        "name": "도현한식당 송천점",
+        "category": "한식"
+      },
+      {
+        "name": "에비뉴다이닝",
+        "category": "한식"
+      }
+    ],
+    "울산": [
+      {
+        "name": "용가회전훠궈 울산삼산점",
+        "category": "중식"
+      },
+      {
+        "name": "옵주방 울산삼산점",
+        "category": "양식"
+      },
+      {
+        "name": "시로",
+        "category": "카페"
+      },
+      {
+        "name": "해탄 울산명촌점",
+        "category": "한식"
+      },
+      {
+        "name": "무거동 보성녹돈 명품한우",
+        "category": "한식"
+      },
+      {
+        "name": "우딬",
+        "category": "카페"
+      },
+      {
+        "name": "메종 듀크",
+        "category": "카페"
+      },
+      {
+        "name": "그라운드30",
+        "category": "카페"
+      },
+      {
+        "name": "콜프로스터스 삼산직영점",
+        "category": "카페"
+      },
+      {
+        "name": "두구동부산갈매기",
+        "category": "한식"
+      },
+      {
+        "name": "마시코 태화강국가정원점",
+        "category": "한식"
+      },
+      {
+        "name": "똘이네초장",
+        "category": "한식"
+      },
+      {
+        "name": "사잇길",
+        "category": "술집"
+      },
+      {
+        "name": "달삼주택 울산삼산달동 본점",
+        "category": "술집"
+      },
+      {
+        "name": "숨은골목",
+        "category": "술집"
+      },
+      {
+        "name": "독도천국",
+        "category": "술집"
+      },
+      {
+        "name": "유쾌한낙지 태화강국가정원본점",
+        "category": "한식"
+      },
+      {
+        "name": "명륜진사갈비 울산성남점",
+        "category": "한식"
+      },
+      {
+        "name": "태백직화숯불구이전문",
+        "category": "한식"
+      },
+      {
+        "name": "김천촌돼지",
+        "category": "한식"
+      },
+      {
+        "name": "임사부 중화요리 몽콕 울산구영리점",
+        "category": "중식"
+      }
+    ],
+    "청주": [
+      {
+        "name": "아키아키",
+        "category": "일식"
+      },
+      {
+        "name": "공간시필",
+        "category": "카페"
+      },
+      {
+        "name": "쿠우쿠우 청주점",
+        "category": "일식"
+      },
+      {
+        "name": "태그원 청주점",
+        "category": "카페"
+      },
+      {
+        "name": "고원집",
+        "category": "한식"
+      },
+      {
+        "name": "소곰간",
+        "category": "카페"
+      },
+      {
+        "name": "카페퍼지",
+        "category": "카페"
+      },
+      {
+        "name": "루체테커피",
+        "category": "카페"
+      },
+      {
+        "name": "블랑제리보보",
+        "category": "카페"
+      },
+      {
+        "name": "미미냉삼",
+        "category": "한식"
+      },
+      {
+        "name": "79bake",
+        "category": "카페"
+      },
+      {
+        "name": "정력왕쭈꾸미",
+        "category": "한식"
+      },
+      {
+        "name": "장원갑 칼국수 청주점",
+        "category": "한식"
+      },
+      {
+        "name": "숨은집",
+        "category": "술집"
+      },
+      {
+        "name": "부강옥 청주직영점",
+        "category": "한식"
+      },
+      {
+        "name": "삼미화로 본점",
+        "category": "한식"
+      },
+      {
+        "name": "숯불에닭 청주율량점",
+        "category": "한식"
+      },
+      {
+        "name": "호이안 본점",
+        "category": "기타"
+      },
+      {
+        "name": "고기다움",
+        "category": "한식"
+      },
+      {
+        "name": "삼동소바 세종점",
+        "category": "술집"
+      },
+      {
+        "name": "한우짝갈비 소농민",
+        "category": "한식"
+      }
+    ],
+    "목포": [
+      {
+        "name": "스트로베리팩토리",
+        "category": "카페"
+      },
+      {
+        "name": "고메스퀘어 목포점",
+        "category": "일식"
+      },
+      {
+        "name": "쿠우쿠우 목포점",
+        "category": "일식"
+      },
+      {
+        "name": "목포락식향",
+        "category": "한식"
+      },
+      {
+        "name": "씨엘비베이커리",
+        "category": "카페"
+      },
+      {
+        "name": "SUKSAN",
+        "category": "카페"
+      },
+      {
+        "name": "그레이레이지 목포",
+        "category": "카페"
+      },
+      {
+        "name": "화신연쇄점",
+        "category": "카페"
+      },
+      {
+        "name": "서미혜인기샌드위치",
+        "category": "양식"
+      },
+      {
+        "name": "샐러디 남악점",
+        "category": "기타"
+      },
+      {
+        "name": "우동이완성되다 목포평화광장점",
+        "category": "술집"
+      },
+      {
+        "name": "황금족발 목포족발 평화광장점",
+        "category": "한식"
+      },
+      {
+        "name": "목포돌게장",
+        "category": "한식"
+      },
+      {
+        "name": "명인집 근대역사관점",
+        "category": "한식"
+      },
+      {
+        "name": "예향한정식 목포보리굴비 평화광장점",
+        "category": "한식"
+      },
+      {
+        "name": "유달콩물",
+        "category": "한식"
+      },
+      {
+        "name": "김근호한정식",
+        "category": "한식"
+      },
+      {
+        "name": "돌집",
+        "category": "한식"
+      },
+      {
+        "name": "용해대패가",
+        "category": "한식"
+      },
+      {
+        "name": "자연에봄샤브",
+        "category": "한식"
+      },
+      {
+        "name": "으뜸",
+        "category": "한식"
+      },
+      {
+        "name": "박만배아리랑보쌈 목포하당점",
+        "category": "한식"
+      },
+      {
+        "name": "해목",
+        "category": "한식"
+      },
+      {
+        "name": "수일식 목포평화광장점",
+        "category": "일식"
+      },
+      {
+        "name": "소심한남자",
+        "category": "일식"
+      },
+      {
+        "name": "오니 본점",
+        "category": "술집"
+      },
+      {
+        "name": "돈카츠공감",
+        "category": "일식"
+      },
+      {
+        "name": "일일공오 1105",
+        "category": "일식"
+      },
+      {
+        "name": "오키니",
+        "category": "술집"
+      },
+      {
+        "name": "정심",
+        "category": "술집"
+      },
+      {
+        "name": "비스트로 로지",
+        "category": "술집"
+      },
+      {
+        "name": "소소",
+        "category": "술집"
+      }
+    ],
+    "남양주": [
+      {
+        "name": "더탄",
+        "category": "중식"
+      },
+      {
+        "name": "호앙비엣 다산점",
+        "category": "기타"
+      },
+      {
+        "name": "스테이564",
+        "category": "양식"
+      },
+      {
+        "name": "온데",
+        "category": "양식"
+      },
+      {
+        "name": "한강으로온장어",
+        "category": "한식"
+      },
+      {
+        "name": "바이웨이 베이커스 별내점",
+        "category": "카페"
+      },
+      {
+        "name": "청와살롱",
+        "category": "카페"
+      },
+      {
+        "name": "티라토레",
+        "category": "카페"
+      },
+      {
+        "name": "구루몽",
+        "category": "카페"
+      },
+      {
+        "name": "후탄",
+        "category": "카페"
+      },
+      {
+        "name": "메가커피 다산역점",
+        "category": "카페"
+      },
+      {
+        "name": "메가커피 별내북부점",
+        "category": "카페"
+      },
+      {
+        "name": "마라공방 다산법조타운점",
+        "category": "중식"
+      },
+      {
+        "name": "온돌오리구이 하남미사본점",
+        "category": "한식"
+      },
+      {
+        "name": "낙원갈비집 의정부고산점",
+        "category": "한식"
+      },
+      {
+        "name": "유정춘천닭갈비막국수 남양주다산본점",
+        "category": "한식"
+      },
+      {
+        "name": "낭만별식 남양주장어맛집 다산점",
+        "category": "한식"
+      },
+      {
+        "name": "백련 오리백숙과 야외바베큐장 불멍삼겹살 묵은지 닭볶음탕",
+        "category": "한식"
+      },
+      {
+        "name": "삼대고등어명장 남양주본점",
+        "category": "한식"
+      },
+      {
+        "name": "토리코코로 별내본점",
+        "category": "일식"
+      },
+      {
+        "name": "우미당 다산역점",
+        "category": "한식"
+      },
+      {
+        "name": "친신마라탕 다산점",
+        "category": "중식"
+      },
+      {
+        "name": "소리소 시골밥상 남양주",
+        "category": "한식"
+      },
+      {
+        "name": "들꽃한상",
+        "category": "한식"
+      },
+      {
+        "name": "온담한식뷔페",
+        "category": "한식"
+      },
+      {
+        "name": "고집통문어칼국수 별내별가람역점",
+        "category": "한식"
+      },
+      {
+        "name": "해품달 별내점",
+        "category": "한식"
+      },
+      {
+        "name": "우리동네삼겹 다산신도시점",
+        "category": "한식"
+      },
+      {
+        "name": "갈비도락 다산점",
+        "category": "한식"
+      },
+      {
+        "name": "박경순포탄갈비 별내본점",
+        "category": "한식"
+      },
+      {
+        "name": "우돈탄 다산본점",
+        "category": "한식"
+      },
+      {
+        "name": "육월애 별내별가람역점",
+        "category": "한식"
+      },
+      {
+        "name": "온규 본점",
+        "category": "일식"
+      },
+      {
+        "name": "카이카츠 다산점",
+        "category": "일식"
+      },
+      {
+        "name": "안돈",
+        "category": "일식"
+      },
+      {
+        "name": "아리노마마",
+        "category": "일식"
+      },
+      {
+        "name": "도쿄미식당 다산점",
+        "category": "일식"
+      },
+      {
+        "name": "빅파이브 다산역점",
+        "category": "술집"
+      },
+      {
+        "name": "이자카야파파",
+        "category": "술집"
+      },
+      {
+        "name": "모에모에",
+        "category": "술집"
+      },
+      {
+        "name": "느낌",
+        "category": "술집"
+      },
+      {
+        "name": "섬동네이야기",
+        "category": "술집"
+      }
+    ]
+  }
+}
